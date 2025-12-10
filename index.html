@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+    <title>Tic Tac Toe</title>
+</head>
+<body>
+    <main>
+        <div class="alertWinner">
+            <p id="alertText">XY winns!</p>
+        </div>
+        <div class="container">
+                <p class="box">X</p>
+                <p class="box">O</p>
+                <p class="box">O</p>
+                <p class="box">X</p>
+                <p class="box">O</p>
+                <p class="box">X</p>
+                <p class="box">O</p>
+                <p class="box">O</p>
+                <p class="box">X</p>
+        </div>
+
+        <form action="" method="get" id="playerForm">
+            <div class="playerInput">
+                <label for="playerOne">Player X :
+                    <input type="text"
+                            placeholder="Daniele"
+                            id="playerOne"
+                            required
+                    >
+                </label>
+                <label for="playerTwo">Player O :
+                    <input type="text"
+                            placeholder="Steve"
+                            id="playerTwo"
+                            required
+                    >
+                </label>
+                <button id="startGame">Start/Restart</button>
+            </div>
+        </form>
+    </main>
+</body>
+</html>
